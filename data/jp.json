@@ -10888,28 +10888,28 @@
 {
 "id": "1575381845506269275",
 "filename": "IMG_5073.png",
-"url": "https://cdn.discordapp.com/attachments/1315597739031003236/1575381845506269275/IMG_5073.png?ex=6b1ae06d&is=6b198eed&hm=8171622508165a0e727f38c3d3a05f1ecf840dfad846434ae5fe76bb983ce791&",
+"url": "https://cdn.discordapp.com/attachments/1315597739031003236/1575381845506269275/IMG_5073.png?ex=6b1b892d&is=6b1a37ad&hm=c0e6bbfdb92f5b132adc4378fe9bf69737f9367a6950e953a5a0bb4657f33ee0&",
 "ctype": "image/png",
 "size": 1365858
 },
 {
 "id": "1575381846005653504",
 "filename": "IMG_5074.png",
-"url": "https://cdn.discordapp.com/attachments/1315597739031003236/1575381846005653504/IMG_5074.png?ex=6b1ae06d&is=6b198eed&hm=915d6c56e6f590e2a732e712c93c931dfed8fb8689e5a184b48ba0aae3803700&",
+"url": "https://cdn.discordapp.com/attachments/1315597739031003236/1575381846005653504/IMG_5074.png?ex=6b1b892d&is=6b1a37ad&hm=d31dcd608eabd31a0ab09232073b59cf993cb0f86e783890ccc7eec1fbe9bc4f&",
 "ctype": "image/png",
 "size": 1610245
 },
 {
 "id": "1575381846521544704",
 "filename": "IMG_5075.png",
-"url": "https://cdn.discordapp.com/attachments/1315597739031003236/1575381846521544704/IMG_5075.png?ex=6b1ae06d&is=6b198eed&hm=5cec93579e3fb30ce8b32820053984846c09a9b03b09cfa7cc2eea675de8e8ba&",
+"url": "https://cdn.discordapp.com/attachments/1315597739031003236/1575381846521544704/IMG_5075.png?ex=6b1b892d&is=6b1a37ad&hm=04eb9aad5b39c4f41a5d5d13461a5e1a30d3fc1108ac56579ede131f41006474&",
 "ctype": "image/png",
 "size": 1851498
 },
 {
 "id": "1575381846986985552",
 "filename": "IMG_5076.png",
-"url": "https://cdn.discordapp.com/attachments/1315597739031003236/1575381846986985552/IMG_5076.png?ex=6b1ae06d&is=6b198eed&hm=25aa58e48319c676a25780003a81f3dc1cc059dcd94e6b4f2d420ee1447985e7&",
+"url": "https://cdn.discordapp.com/attachments/1315597739031003236/1575381846986985552/IMG_5076.png?ex=6b1b892d&is=6b1a37ad&hm=1709c6d55841332e1b6cf26a372ac97ee2fc3860fb77ac5ee30bd64f37eea3bd&",
 "ctype": "image/png",
 "size": 1851005
 }
@@ -11489,6 +11489,46 @@
 "ts": "2026-12-10T05:17:27.149000+00:00",
 "edited": false,
 "content": "このシステムはiTranslatorのプレミアムアカウントで運用していたのですが、年間99ドルかかっていました。無料版に戻そうと思うので、少々使い勝手が悪くなると思いますが、不便を感じたら課金します。",
+"atts": [],
+"embeds": [],
+"stickers": []
+},
+{
+"id": "1580454607694471201",
+"name": "iTranslator",
+"ts": "2026-12-10T05:22:21.901000+00:00",
+"edited": true,
+"content": "",
+"atts": [],
+"embeds": [],
+"stickers": []
+},
+{
+"id": "1580454974461182063",
+"name": "roron_at_bedrock",
+"ts": "2026-12-10T05:23:49.345000+00:00",
+"edited": false,
+"content": "/autotranslate display EN-ES",
+"atts": [],
+"embeds": [],
+"stickers": []
+},
+{
+"id": "1580455236475162776",
+"name": "roron_at_bedrock",
+"ts": "2026-12-10T05:24:51.814000+00:00",
+"edited": false,
+"content": "/autotranslate displa name:EN-ES",
+"atts": [],
+"embeds": [],
+"stickers": []
+},
+{
+"id": "1580455287624568926",
+"name": "Connections Bot",
+"ts": "2026-12-10T05:25:04.009000+00:00",
+"edited": false,
+"content": "",
 "atts": [],
 "embeds": [],
 "stickers": []
