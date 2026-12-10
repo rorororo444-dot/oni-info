@@ -13851,5 +13851,15 @@
 "atts": [],
 "embeds": [],
 "stickers": []
+},
+{
+"id": "1580457162835230812",
+"name": "roron_at_bedrock",
+"ts": "2026-12-10T05:32:31.094000+00:00",
+"edited": false,
+"content": "I reviewed the settings to match the free version, removed the reminder feature, and reduced the number of settings. Translations for Japanese, English, Russian, Spanish, and Korean free-chat will remain as before, but a vote will be required every 10,000 words. I’ll monitor how it works and see whether it causes any inconvenience.",
+"atts": [],
+"embeds": [],
+"stickers": []
 }
 ]

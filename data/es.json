@@ -2098,5 +2098,15 @@
 "atts": [],
 "embeds": [],
 "stickers": []
+},
+{
+"id": "1580457163577364614",
+"name": "roron_at_bedrock",
+"ts": "2026-12-10T05:32:31.271000+00:00",
+"edited": false,
+"content": "He revisado la configuración para adaptarla a la versión gratuita, he eliminado la función de recordatorios y he reducido el número de ajustes. Las traducciones de los canales free-chat en japonés, inglés, ruso, español y coreano seguirán como hasta ahora, pero será necesario votar cada 10000 palabras. Lo pondremos en marcha y comprobaremos si resulta incómodo.",
+"atts": [],
+"embeds": [],
+"stickers": []
 }
 ]
