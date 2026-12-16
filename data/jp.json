@@ -10888,28 +10888,28 @@
 {
 "id": "1575381845506269275",
 "filename": "IMG_5073.png",
-"url": "https://cdn.discordapp.com/attachments/1315597739031003236/1575381845506269275/IMG_5073.png?ex=6b22c96d&is=6b2177ed&hm=a19c50791394bd58aef4239f1d80dc1d9bd6d3a8036447f3664341070bd2d0e7&",
+"url": "https://cdn.discordapp.com/attachments/1315597739031003236/1575381845506269275/IMG_5073.png?ex=6b23722d&is=6b2220ad&hm=a61ae0d86a8ff0b786c09a5053874e16c1ed684f73e3e8446bee05714b53fb6d&",
 "ctype": "image/png",
 "size": 1365858
 },
 {
 "id": "1575381846005653504",
 "filename": "IMG_5074.png",
-"url": "https://cdn.discordapp.com/attachments/1315597739031003236/1575381846005653504/IMG_5074.png?ex=6b22c96d&is=6b2177ed&hm=2d9a08901a916941e4d3a626892904137b70fe9889c7b86b206c7d0d9e5aa11a&",
+"url": "https://cdn.discordapp.com/attachments/1315597739031003236/1575381846005653504/IMG_5074.png?ex=6b23722d&is=6b2220ad&hm=63009fa66b93700a836769c3448d369b5fb255bc90b0e7147280b4155ef6f8f8&",
 "ctype": "image/png",
 "size": 1610245
 },
 {
 "id": "1575381846521544704",
 "filename": "IMG_5075.png",
-"url": "https://cdn.discordapp.com/attachments/1315597739031003236/1575381846521544704/IMG_5075.png?ex=6b22c96d&is=6b2177ed&hm=3e5540b4a7d15cd84f6b2dc2d41c5404a810b856949ba594cbac6133f2dcea0f&",
+"url": "https://cdn.discordapp.com/attachments/1315597739031003236/1575381846521544704/IMG_5075.png?ex=6b23722d&is=6b2220ad&hm=caa15cbce650ec2676cf9885f4be0c1383e5d6767d697c4da64d9331105da2a0&",
 "ctype": "image/png",
 "size": 1851498
 },
 {
 "id": "1575381846986985552",
 "filename": "IMG_5076.png",
-"url": "https://cdn.discordapp.com/attachments/1315597739031003236/1575381846986985552/IMG_5076.png?ex=6b22c96d&is=6b2177ed&hm=7ebdf884bf5d5ddb88167633e18ea7632a910aa7ae6cbf65855ecfaeb1fd3b5d&",
+"url": "https://cdn.discordapp.com/attachments/1315597739031003236/1575381846986985552/IMG_5076.png?ex=6b23722d&is=6b2220ad&hm=9975e844d3789cc31db07d1b0191db772e9649e7a4104d07e96b7e36642998e1&",
 "ctype": "image/png",
 "size": 1851005
 }
@@ -11649,6 +11649,16 @@
 "ts": "2026-12-15T12:33:14.439000+00:00",
 "edited": false,
 "content": "ポータルやるよ",
+"atts": [],
+"embeds": [],
+"stickers": []
+},
+{
+"id": "1582629497809928223",
+"name": "roron_at_bedrock",
+"ts": "2026-12-16T05:24:36.112000+00:00",
+"edited": false,
+"content": "攻城戦",
 "atts": [],
 "embeds": [],
 "stickers": []
