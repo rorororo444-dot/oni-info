@@ -12065,5 +12065,33 @@
 "atts": [],
 "embeds": [],
 "stickers": []
+},
+{
+"id": "1588025404881510480",
+"name": "roron_at_bedrock",
+"ts": "2026-12-31T02:46:00.609000+00:00",
+"edited": false,
+"content": "42%で9周のしか見つからず。いいのあったら教えて",
+"atts": [
+{
+"id": "1588025404407546007",
+"filename": "Screenshot_20261231_114442_KOA_Frost__Flame.jpg",
+"url": "https://cdn.discordapp.com/attachments/1315597739031003236/1588025404407546007/Screenshot_20261231_114442_KOA_Frost__Flame.jpg?ex=6b371368&is=6b35c1e8&hm=1f7205cc9df5d0d62e2d5357f21182ff6e5a2fa7427a29a6536e4c723f94734a&",
+"ctype": "image/jpeg",
+"size": 156495
+}
+],
+"embeds": [],
+"stickers": []
+},
+{
+"id": "1588025557101060228",
+"name": "roron_at_bedrock",
+"ts": "2026-12-31T02:46:36.901000+00:00",
+"edited": false,
+"content": "9周回ね",
+"atts": [],
+"embeds": [],
+"stickers": []
 }
 ]
